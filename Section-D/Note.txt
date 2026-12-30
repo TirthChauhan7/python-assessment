@@ -1,0 +1,7 @@
+Testing and Correction
+
+- While testing, I found the receipt showed a Rs 0.00 loyalty discount even when no discount applied.
+- I added `if discount > 0` so the discount line appears only when the customer qualifies.
+- The corrected code also uses `math.isfinite()` to reject `NaN` and infinite prices, 
+which Python can otherwise accept as floats.
+- These changes make the receipt clearer and keep invalid price values out of the bill total.
